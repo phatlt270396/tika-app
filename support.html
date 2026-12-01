@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support — Tika</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <p><a href="index.html">← Tika</a></p>
+  <h1>Support</h1>
+
+  <h2>Contact us</h2>
+  <p>Found a bug or have an idea? <a id="issues" href="../../issues">Open an issue on GitHub</a>. We read every one.</p>
+
+  <h2>Common questions</h2>
+  <h3>How do I exit kid mode?</h3>
+  <p>Hold the lock in the top corner for 3 seconds, then enter your parent PIN. The first time, you'll set the PIN.</p>
+  <h3>I forgot my parent PIN.</h3>
+  <p>Open Tika's <em>Settings</em> tab and tap <em>Reset parent PIN</em>. You'll set a new one the next time you exit kid mode.</p>
+  <h3>How do I stop my child from leaving the app?</h3>
+  <p>Use Guided Access: <em>Settings › Accessibility › Guided Access</em>. Then open kid mode and triple-click the side button. Tika's <em>Settings › Lock the app for your child</em> walks you through it.</p>
+  <h3>I don't hear the alarm.</h3>
+  <p>Allow notifications for Tika in <em>Settings › Notifications</em>, and check that your ringer is on.</p>
+  <h3>How do I restore Pro on a new device?</h3>
+  <p>Open the <em>Pro</em> tab and tap <em>Restore Purchases</em>.</p>
+  <h3>How do I cancel the yearly plan?</h3>
+  <p><em>Settings › your name › Subscriptions › Tika</em>.</p>
+
+  <p><a href="privacy.html">Privacy Policy</a></p>
+</main>
+<script>
+  // Point the issues link at this repo: https://<user>.github.io/<repo>/ → https://github.com/<user>/<repo>/issues
+  const user = location.hostname.split('.')[0], repo = location.pathname.split('/')[1];
+  if (location.hostname.endsWith('github.io') && repo) document.getElementById('issues').href = `https://github.com/${user}/${repo}/issues`;
+</script>
+</body>
+</html>
